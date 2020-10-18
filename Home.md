@@ -7,8 +7,8 @@ Welcome to the Megacosm-Generator wiki!
 5. http://127.0.0.1:8000/flag
 
 bad data:
-mundaneitem.data
-misfire.data
+1. mundaneitem.data
+2. misfire.data
 
 ```
 >python reimport_data.py
